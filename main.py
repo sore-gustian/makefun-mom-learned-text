@@ -1,15 +1,16 @@
 """Answer Your Mother.
 
-Draft thinking: a new texter who has just discovered emphasis will use
-all of it at once. The claps between words turn a simple complaint into
-a performance, and then, unbothered, she carries straight on to dinner.
+Revision: ALL-CAPS fragments, one tech confusion, a named recipient and
+a sign-off, because a real first text tries to be a letter, a shout and
+a phone call at the same time. The claps stay; Sarah and Sunday 6 make
+it a scene instead of a slogan.
 """
 
 import os
 
 ENTRY = (
-    "HI IT'S MOM. WHY *clap* IS *clap* NOBODY *clap* ANSWERING *clap* "
-    "THEIR *clap* MOTHER?? Dinner Sunday."
+    "HI IT'S MOM. WHY *clap* IS *clap* NOBODY *clap* ANSWERING?? IS "
+    "THIS THING RECORDING? DINNER SUNDAY 6, SARAH. LOVE, MOM"
 )
 
 
